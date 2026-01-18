@@ -1,1 +1,4 @@
+# Node.js / npm
 node_modules/
+.env
+/uploads/*
